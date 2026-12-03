@@ -29,15 +29,15 @@
       "count": 14
     },
     {
+      "brand": "BIOPAC",
+      "count": 12
+    },
+    {
       "brand": "Suunto",
       "count": 12
     },
     {
       "brand": "Heal Force",
-      "count": 12
-    },
-    {
-      "brand": "BIOPAC",
       "count": 12
     },
     {
@@ -57,7 +57,7 @@
       "count": 6
     },
     {
-      "brand": "Braun",
+      "brand": "ADInstruments",
       "count": 6
     },
     {
@@ -65,12 +65,16 @@
       "count": 6
     },
     {
-      "brand": "ADInstruments",
+      "brand": "Braun",
       "count": 6
     },
     {
       "brand": "Omega",
       "count": 6
+    },
+    {
+      "brand": "KERN",
+      "count": 5
     },
     {
       "brand": "Testo",
@@ -81,19 +85,19 @@
       "count": 5
     },
     {
-      "brand": "KERN",
-      "count": 5
-    },
-    {
-      "brand": "Mind Media",
-      "count": 4
-    },
-    {
       "brand": "Hidalgo",
       "count": 4
     },
     {
       "brand": "Vernier",
+      "count": 4
+    },
+    {
+      "brand": "Fitbit",
+      "count": 4
+    },
+    {
+      "brand": "Mind Media",
       "count": 4
     },
     {
@@ -105,19 +109,7 @@
       "count": 4
     },
     {
-      "brand": "Fitbit",
-      "count": 4
-    },
-    {
       "brand": "S&ME Company",
-      "count": 3
-    },
-    {
-      "brand": "Nanjing Ronghua",
-      "count": 3
-    },
-    {
-      "brand": "Advanced Brain Monitoring",
       "count": 3
     },
     {
@@ -125,11 +117,7 @@
       "count": 3
     },
     {
-      "brand": "NIPPON",
-      "count": 3
-    },
-    {
-      "brand": "Shimmer Sensing",
+      "brand": "Vyaire Medical",
       "count": 3
     },
     {
@@ -137,11 +125,15 @@
       "count": 3
     },
     {
+      "brand": "Nanjing Ronghua",
+      "count": 3
+    },
+    {
       "brand": "Libelium Co.",
       "count": 3
     },
     {
-      "brand": "Vyaire Medical",
+      "brand": "Advanced Brain Monitoring",
       "count": 3
     },
     {
@@ -149,19 +141,15 @@
       "count": 3
     },
     {
-      "brand": "Nikkiso-Therm",
-      "count": 2
+      "brand": "Shimmer Sensing",
+      "count": 3
     },
     {
-      "brand": "NeuroSky",
-      "count": 2
+      "brand": "NIPPON",
+      "count": 3
     },
     {
-      "brand": "Zephyr",
-      "count": 2
-    },
-    {
-      "brand": "Maastricht Instruments",
+      "brand": "Honeywell",
       "count": 2
     },
     {
@@ -169,11 +157,59 @@
       "count": 2
     },
     {
-      "brand": "Honeywell",
+      "brand": "CompuMedics Ltd.",
       "count": 2
     },
     {
-      "brand": "BodyCap",
+      "brand": "Beurer",
+      "count": 2
+    },
+    {
+      "brand": "LifeSense",
+      "count": 2
+    },
+    {
+      "brand": "FluxTeq",
+      "count": 2
+    },
+    {
+      "brand": "Nikkiso-Therm",
+      "count": 2
+    },
+    {
+      "brand": "Zephyr",
+      "count": 2
+    },
+    {
+      "brand": "Bitalino",
+      "count": 2
+    },
+    {
+      "brand": "DMS",
+      "count": 2
+    },
+    {
+      "brand": "Nonin Medical",
+      "count": 2
+    },
+    {
+      "brand": "CGX",
+      "count": 2
+    },
+    {
+      "brand": "Samsung",
+      "count": 2
+    },
+    {
+      "brand": "Philips",
+      "count": 2
+    },
+    {
+      "brand": "Maastricht Instruments",
+      "count": 2
+    },
+    {
+      "brand": "Mettler Toledo",
       "count": 2
     },
     {
@@ -185,51 +221,11 @@
       "count": 2
     },
     {
-      "brand": "FluxTeq",
+      "brand": "NeuroSky",
       "count": 2
     },
     {
-      "brand": "LifeSense",
-      "count": 2
-    },
-    {
-      "brand": "CompuMedics Ltd.",
-      "count": 2
-    },
-    {
-      "brand": "Samsung",
-      "count": 2
-    },
-    {
-      "brand": "Mettler Toledo",
-      "count": 2
-    },
-    {
-      "brand": "CGX",
-      "count": 2
-    },
-    {
-      "brand": "Nonin Medical",
-      "count": 2
-    },
-    {
-      "brand": "DMS",
-      "count": 2
-    },
-    {
-      "brand": "Philips",
-      "count": 2
-    },
-    {
-      "brand": "Beurer",
-      "count": 2
-    },
-    {
-      "brand": "PLUX",
-      "count": 2
-    },
-    {
-      "brand": "Bitalino",
+      "brand": "BodyCap",
       "count": 2
     },
     {
@@ -237,19 +233,11 @@
       "count": 2
     },
     {
+      "brand": "PLUX",
+      "count": 2
+    },
+    {
       "brand": "BEC-Ca",
-      "count": 1
-    },
-    {
-      "brand": "Roche Diagnostica",
-      "count": 1
-    },
-    {
-      "brand": "Recipe",
-      "count": 1
-    },
-    {
-      "brand": "PerkinElmer",
       "count": 1
     },
     {
@@ -257,27 +245,15 @@
       "count": 1
     },
     {
-      "brand": "TECNIMED SRL",
+      "brand": "PerkinElmer",
       "count": 1
     },
     {
-      "brand": "Yukai",
+      "brand": "Recipe",
       "count": 1
     },
     {
-      "brand": "Innpitron",
-      "count": 1
-    },
-    {
-      "brand": "Teclock",
-      "count": 1
-    },
-    {
-      "brand": "Lattron",
-      "count": 1
-    },
-    {
-      "brand": "Advance",
+      "brand": "Roche Diagnostica",
       "count": 1
     },
     {
@@ -285,15 +261,11 @@
       "count": 1
     },
     {
-      "brand": "Moor",
+      "brand": "Advance",
       "count": 1
     },
     {
-      "brand": "Gigarise",
-      "count": 1
-    },
-    {
-      "brand": "O&R Medical",
+      "brand": "Lattron",
       "count": 1
     },
     {
@@ -305,67 +277,27 @@
       "count": 1
     },
     {
-      "brand": "Ambient labs",
+      "brand": "Gigarise",
       "count": 1
     },
     {
-      "brand": "O2HEALTH",
+      "brand": "Yukai",
       "count": 1
     },
     {
-      "brand": "Hesvit",
+      "brand": "Moor",
       "count": 1
     },
     {
-      "brand": "CMM",
+      "brand": "Innpitron",
       "count": 1
     },
     {
-      "brand": "Movisens",
+      "brand": "Teclock",
       "count": 1
     },
     {
-      "brand": "National",
-      "count": 1
-    },
-    {
-      "brand": "POSH Mobile Ltd.",
-      "count": 1
-    },
-    {
-      "brand": "Microsoft",
-      "count": 1
-    },
-    {
-      "brand": "MedAir AB",
-      "count": 1
-    },
-    {
-      "brand": "Pocket-Pal",
-      "count": 1
-    },
-    {
-      "brand": "G.tech",
-      "count": 1
-    },
-    {
-      "brand": "NeuLog",
-      "count": 1
-    },
-    {
-      "brand": "GRAM Co.",
-      "count": 1
-    },
-    {
-      "brand": "Logitech",
-      "count": 1
-    },
-    {
-      "brand": "MR&D Pulse",
-      "count": 1
-    },
-    {
-      "brand": "Tyco Healthcare Group LP",
+      "brand": "TECNIMED SRL",
       "count": 1
     },
     {
@@ -377,47 +309,71 @@
       "count": 1
     },
     {
-      "brand": "Tobii",
+      "brand": "Pocket-Pal",
       "count": 1
     },
     {
-      "brand": "Kofoe",
+      "brand": "O&R Medical",
       "count": 1
     },
     {
-      "brand": "Xiaomi",
+      "brand": "G.tech",
       "count": 1
     },
     {
-      "brand": "EXTECH Instruments",
+      "brand": "NeuLog",
       "count": 1
     },
     {
-      "brand": "CorTemp",
+      "brand": "Logitech",
       "count": 1
     },
     {
-      "brand": "Promise Technology",
+      "brand": "GRAM Co.",
       "count": 1
     },
     {
-      "brand": "Spirit-Mind",
+      "brand": "Tyco Healthcare Group LP",
       "count": 1
     },
     {
-      "brand": "Tianjin Jingjin",
+      "brand": "MR&D Pulse",
       "count": 1
     },
     {
-      "brand": "PESA",
+      "brand": "POSH Mobile Ltd.",
       "count": 1
     },
     {
-      "brand": "Medtronic",
+      "brand": "National",
       "count": 1
     },
     {
-      "brand": "DFM20-10",
+      "brand": "MedAir AB",
+      "count": 1
+    },
+    {
+      "brand": "Microsoft",
+      "count": 1
+    },
+    {
+      "brand": "Movisens",
+      "count": 1
+    },
+    {
+      "brand": "CMM",
+      "count": 1
+    },
+    {
+      "brand": "Hesvit",
+      "count": 1
+    },
+    {
+      "brand": "O2HEALTH",
+      "count": 1
+    },
+    {
+      "brand": "Ambient labs",
       "count": 1
     },
     {
@@ -425,19 +381,63 @@
       "count": 1
     },
     {
-      "brand": "Kingst",
-      "count": 1
-    },
-    {
       "brand": "Intercross",
       "count": 1
     },
     {
-      "brand": "Dr. Diary Plus",
+      "brand": "Kingst",
       "count": 1
     },
     {
-      "brand": "Courage-Khazaka MPA-5",
+      "brand": "DFM20-10",
+      "count": 1
+    },
+    {
+      "brand": "CorTemp",
+      "count": 1
+    },
+    {
+      "brand": "EXTECH Instruments",
+      "count": 1
+    },
+    {
+      "brand": "Xiaomi",
+      "count": 1
+    },
+    {
+      "brand": "Medtronic",
+      "count": 1
+    },
+    {
+      "brand": "PESA",
+      "count": 1
+    },
+    {
+      "brand": "Kofoe",
+      "count": 1
+    },
+    {
+      "brand": "Tobii",
+      "count": 1
+    },
+    {
+      "brand": "Promise Technology",
+      "count": 1
+    },
+    {
+      "brand": "Tianjin Jingjin",
+      "count": 1
+    },
+    {
+      "brand": "Spirit-Mind",
+      "count": 1
+    },
+    {
+      "brand": "Ellab",
+      "count": 1
+    },
+    {
+      "brand": "Nikkiso-YSI",
       "count": 1
     },
     {
@@ -449,11 +449,15 @@
       "count": 1
     },
     {
-      "brand": "Nikkiso-YSI",
+      "brand": "Courage-Khazaka MPA-5",
       "count": 1
     },
     {
-      "brand": "Ellab",
+      "brand": "Dr. Diary Plus",
+      "count": 1
+    },
+    {
+      "brand": "Lepu Medical",
       "count": 1
     },
     {
@@ -462,6 +466,10 @@
     },
     {
       "brand": "DynaSense",
+      "count": 1
+    },
+    {
+      "brand": "Yumo",
       "count": 1
     },
     {
@@ -489,11 +497,7 @@
       "count": 1
     },
     {
-      "brand": "Yumo",
-      "count": 1
-    },
-    {
-      "brand": "Lepu Medical",
+      "brand": "Oxycon",
       "count": 1
     },
     {
@@ -501,15 +505,11 @@
       "count": 1
     },
     {
-      "brand": "Oxycon",
+      "brand": "Medisana",
       "count": 1
     },
     {
       "brand": "Abbott",
-      "count": 1
-    },
-    {
-      "brand": "Medisana",
       "count": 1
     },
     {
@@ -564,6 +564,41 @@
   "n_studies_with_brand": 263,
   "by_signal": [
     {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Blood pressure",
+      "count": 1
+    },
+    {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Heart/Pulse rate",
+      "count": 2
+    },
+    {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Metabolic rate/Gas exchange",
+      "count": 1
+    },
+    {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Oxygen saturation",
+      "count": 1
+    },
+    {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Skin conductance",
+      "count": 1
+    },
+    {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Skin temperature",
+      "count": 1
+    },
+    {
+      "physio-sensor-brand": "ADInstruments",
+      "physio-parameter": "Sweat indicators",
+      "count": 3
+    },
+    {
       "physio-sensor-brand": "BIOPAC",
       "physio-parameter": "EEG",
       "count": 3
@@ -582,11 +617,6 @@
       "physio-sensor-brand": "BIOPAC",
       "physio-parameter": "Skin temperature",
       "count": 9
-    },
-    {
-      "physio-sensor-brand": "Braun",
-      "physio-parameter": "Core/Body temperature",
-      "count": 6
     },
     {
       "physio-sensor-brand": "Emotiv",

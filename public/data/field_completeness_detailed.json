@@ -59,9 +59,9 @@
       },
       {
         "field": "Data availability statement",
-        "count": 93,
+        "count": 99,
         "denominator": 295,
-        "pct": 31.5,
+        "pct": 33.6,
         "rule": "general"
       }
     ]
@@ -70,9 +70,9 @@
     "fields": [
       {
         "field": "Sample size calculation",
-        "count": 73,
+        "count": 75,
         "denominator": 295,
-        "pct": 24.7,
+        "pct": 25.4,
         "rule": "general"
       },
       {
@@ -172,30 +172,30 @@
       },
       {
         "field": "Number of MST points",
-        "count": 143,
-        "denominator": 144,
+        "count": 144,
+        "denominator": 145,
         "pct": 99.3,
         "rule": "mst"
       },
       {
         "field": "MST formula used",
-        "count": 131,
-        "denominator": 144,
+        "count": 132,
+        "denominator": 145,
         "pct": 91.0,
         "rule": "mst"
       },
       {
         "field": "Full formula text",
-        "count": 121,
-        "denominator": 144,
-        "pct": 84.0,
+        "count": 122,
+        "denominator": 145,
+        "pct": 84.1,
         "rule": "mst"
       },
       {
         "field": "Weighting factors per region",
-        "count": 111,
-        "denominator": 144,
-        "pct": 77.1,
+        "count": 112,
+        "denominator": 145,
+        "pct": 77.2,
         "rule": "mst"
       }
     ]

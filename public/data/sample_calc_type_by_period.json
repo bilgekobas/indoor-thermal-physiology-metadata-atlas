@@ -27,6 +27,11 @@
     },
     {
       "period": "2019\u201320",
+      "type": "Post hoc",
+      "count": 1
+    },
+    {
+      "period": "2019\u201320",
       "type": "Precedence",
       "count": 3
     },

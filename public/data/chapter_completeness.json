@@ -43,8 +43,8 @@
       },
       {
         "field": "Data availability statement",
-        "count": 93,
-        "pct": 31.5
+        "count": 99,
+        "pct": 33.6
       }
     ],
     "n_studies": 295
@@ -53,8 +53,8 @@
     "fields": [
       {
         "field": "Sample size calculation",
-        "count": 73,
-        "pct": 24.7
+        "count": 75,
+        "pct": 25.4
       },
       {
         "field": "Total sample size",
@@ -158,23 +158,23 @@
       },
       {
         "field": "Number of MST points",
-        "count": 122,
-        "pct": 41.4
+        "count": 123,
+        "pct": 41.7
       },
       {
         "field": "MST formula used",
-        "count": 110,
-        "pct": 37.3
+        "count": 111,
+        "pct": 37.6
       },
       {
         "field": "Full formula text",
-        "count": 103,
-        "pct": 34.9
+        "count": 104,
+        "pct": 35.3
       },
       {
         "field": "Weighting factors per region",
-        "count": 93,
-        "pct": 31.5
+        "count": 94,
+        "pct": 31.9
       }
     ],
     "n_studies": 295

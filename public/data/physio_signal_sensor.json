@@ -318,7 +318,7 @@
     {
       "signal": "Oxygen saturation",
       "physio-sensing-method": "NR",
-      "count": 2
+      "count": 3
     },
     {
       "signal": "Oxygen saturation",
@@ -1337,6 +1337,12 @@
     },
     {
       "signal": "Oxygen saturation",
+      "physio-sensing-method": "NR",
+      "period": "2021\u201322",
+      "count": 1
+    },
+    {
+      "signal": "Oxygen saturation",
       "physio-sensing-method": "OHR/PPG",
       "period": "2023\u201324",
       "count": 1
@@ -2027,7 +2033,7 @@
     },
     {
       "signal": "Oxygen saturation",
-      "count": 32
+      "count": 33
     },
     {
       "signal": "Perfusion index",
@@ -2193,7 +2199,7 @@
     },
     {
       "signal": "Oxygen saturation",
-      "count": 32
+      "count": 33
     },
     {
       "signal": "Perfusion index",
@@ -3180,6 +3186,12 @@
       "physio-sensing-method": "NR",
       "brand": "CompuMedics Ltd.",
       "count": 2
+    },
+    {
+      "signal": "Oxygen saturation",
+      "physio-sensing-method": "NR",
+      "brand": "NR",
+      "count": 1
     },
     {
       "signal": "Oxygen saturation",

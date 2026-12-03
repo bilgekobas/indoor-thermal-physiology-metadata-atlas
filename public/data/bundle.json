@@ -3412,8 +3412,8 @@
         },
         {
           "field": "Data availability statement",
-          "count": 93,
-          "pct": 31.5
+          "count": 99,
+          "pct": 33.6
         }
       ],
       "n_studies": 295
@@ -3422,8 +3422,8 @@
       "fields": [
         {
           "field": "Sample size calculation",
-          "count": 73,
-          "pct": 24.7
+          "count": 75,
+          "pct": 25.4
         },
         {
           "field": "Total sample size",
@@ -3527,23 +3527,23 @@
         },
         {
           "field": "Number of MST points",
-          "count": 122,
-          "pct": 41.4
+          "count": 123,
+          "pct": 41.7
         },
         {
           "field": "MST formula used",
-          "count": 110,
-          "pct": 37.3
+          "count": 111,
+          "pct": 37.6
         },
         {
           "field": "Full formula text",
-          "count": 103,
-          "pct": 34.9
+          "count": 104,
+          "pct": 35.3
         },
         {
           "field": "Weighting factors per region",
-          "count": 93,
-          "pct": 31.5
+          "count": 94,
+          "pct": 31.9
         }
       ],
       "n_studies": 295
@@ -8368,6 +8368,7 @@
           "Biomarkers: Immunoglobulin E (IgE)",
           "Core/Body temperature",
           "Heart/Pulse rate",
+          "Oxygen saturation",
           "Skin temperature"
         ],
         "count": 1,
@@ -8903,11 +8904,11 @@
       },
       {
         "size": 4,
-        "count": 37
+        "count": 36
       },
       {
         "size": 5,
-        "count": 15
+        "count": 16
       },
       {
         "size": 6,
@@ -21113,11 +21114,11 @@
         },
         {
           "label": "Oxygen saturation",
-          "count": 32,
+          "count": 33,
           "cells": [
             {
               "setting": "Lab",
-              "count": 23,
+              "count": 24,
               "ids": [
                 "1014_1",
                 "1022_1",
@@ -21131,6 +21132,7 @@
                 "1141_1",
                 "1145_1",
                 "1148_1",
+                "1158_1",
                 "1160_1",
                 "1167_1",
                 "1177_1",
@@ -43649,6 +43651,7 @@
             "Biomarkers: Immunoglobulin E (IgE)",
             "Core/Body temperature",
             "Heart/Pulse rate",
+            "Oxygen saturation",
             "Skin temperature"
           ],
           "methods": [
@@ -43741,6 +43744,12 @@
           },
           {
             "signals": "Heart/Pulse rate",
+            "methods": "Not reported",
+            "sites": "Not reported",
+            "brands": "Not reported"
+          },
+          {
+            "signals": "Oxygen saturation",
             "methods": "Not reported",
             "sites": "Not reported",
             "brands": "Not reported"
@@ -56119,7 +56128,7 @@
             "Cwb, Cwa"
           ],
           "availability": [
-            "Not reported"
+            "Upon request"
           ],
           "protocol": [
             "Blinding",
@@ -56830,7 +56839,7 @@
             "Dwa"
           ],
           "availability": [
-            "Not reported"
+            "Upon request"
           ],
           "protocol": [
             "Circadian control",
@@ -57224,7 +57233,7 @@
             "Dfa/Dfb"
           ],
           "availability": [
-            "Not reported"
+            "Upon request"
           ],
           "protocol": [
             "Observed clothing",
@@ -57612,7 +57621,7 @@
             "Not reported"
           ],
           "availability": [
-            "Not reported"
+            "Upon request"
           ],
           "protocol": [
             "Avoid physical activity",
@@ -58066,7 +58075,7 @@
             "BSk"
           ],
           "availability": [
-            "Not reported"
+            "Upon request"
           ],
           "protocol": [
             "Avoid stimulants",
@@ -58873,7 +58882,7 @@
             "Cwa"
           ],
           "availability": [
-            "Not reported"
+            "Upon request"
           ],
           "protocol": [
             "Avoid heavy meals",
@@ -58927,12 +58936,12 @@
     "data": [
       {
         "category": "Population",
-        "pct_reported": 60.4,
+        "pct_reported": 60.5,
         "n_fields": 18
       },
       {
         "category": "Physiological",
-        "pct_reported": 64.9,
+        "pct_reported": 65.1,
         "n_fields": 12
       },
       {
@@ -59036,7 +59045,7 @@
       {
         "period": "2017–18",
         "status": "NR",
-        "count": 47
+        "count": 41
       },
       {
         "period": "2019–20",
@@ -59046,12 +59055,12 @@
       {
         "period": "2019–20",
         "status": "NC",
-        "count": 6
+        "count": 5
       },
       {
         "period": "2019–20",
         "status": "NR",
-        "count": 54
+        "count": 51
       },
       {
         "period": "2019–20",
@@ -59076,7 +59085,7 @@
       {
         "period": "2021–22",
         "status": "NR",
-        "count": 51
+        "count": 46
       },
       {
         "period": "2021–22",
@@ -59086,7 +59095,7 @@
       {
         "period": "2021–22",
         "status": "Upon request",
-        "count": 18
+        "count": 19
       },
       {
         "period": "2023–24",
@@ -59101,12 +59110,12 @@
       {
         "period": "2023–24",
         "status": "NR",
-        "count": 12
+        "count": 6
       },
       {
         "period": "2023–24",
         "status": "Not available for sharing",
-        "count": 16
+        "count": 14
       },
       {
         "period": "2023–24",
@@ -59117,10 +59126,10 @@
     "period_n": {
       "2013–14": 11,
       "2015–16": 15,
-      "2017–18": 47,
-      "2019–20": 63,
-      "2021–22": 81,
-      "2023–24": 78
+      "2017–18": 41,
+      "2019–20": 59,
+      "2021–22": 77,
+      "2023–24": 70
     },
     "periods": [
       "2013–14",
@@ -59129,7 +59138,8 @@
       "2019–20",
       "2021–22",
       "2023–24"
-    ]
+    ],
+    "unit": "publications"
   },
   "domain_comanipulation": {
     "n_domains_distribution": [
@@ -61718,9 +61728,9 @@
         },
         {
           "field": "Data availability statement",
-          "count": 93,
+          "count": 99,
           "denominator": 295,
-          "pct": 31.5,
+          "pct": 33.6,
           "rule": "general"
         }
       ]
@@ -61729,9 +61739,9 @@
       "fields": [
         {
           "field": "Sample size calculation",
-          "count": 73,
+          "count": 75,
           "denominator": 295,
-          "pct": 24.7,
+          "pct": 25.4,
           "rule": "general"
         },
         {
@@ -61831,30 +61841,30 @@
         },
         {
           "field": "Number of MST points",
-          "count": 143,
-          "denominator": 144,
+          "count": 144,
+          "denominator": 145,
           "pct": 99.3,
           "rule": "mst"
         },
         {
           "field": "MST formula used",
-          "count": 131,
-          "denominator": 144,
+          "count": 132,
+          "denominator": 145,
           "pct": 91.0,
           "rule": "mst"
         },
         {
           "field": "Full formula text",
-          "count": 121,
-          "denominator": 144,
-          "pct": 84.0,
+          "count": 122,
+          "denominator": 145,
+          "pct": 84.1,
           "rule": "mst"
         },
         {
           "field": "Weighting factors per region",
-          "count": 111,
-          "denominator": 144,
-          "pct": 77.1,
+          "count": 112,
+          "denominator": 145,
+          "pct": 77.2,
           "rule": "mst"
         }
       ]
@@ -100108,7 +100118,7 @@
       },
       {
         "parameter": "Oxygen saturation",
-        "count": 32
+        "count": 33
       },
       {
         "parameter": "Skin conductance",
@@ -100143,15 +100153,15 @@
         "count": 5
       },
       {
-        "parameter": "EMG",
-        "count": 3
-      },
-      {
         "parameter": "Biomarkers: Alpha-amylase",
         "count": 3
       },
       {
-        "parameter": "Glucose",
+        "parameter": "EMG",
+        "count": 3
+      },
+      {
+        "parameter": "Biomarkers: Free thyroxine (FT4)",
         "count": 2
       },
       {
@@ -100159,7 +100169,7 @@
         "count": 2
       },
       {
-        "parameter": "Biomarkers: Free thyroxine (FT4)",
+        "parameter": "Biomarkers: Heat shock protein (HSP)",
         "count": 2
       },
       {
@@ -100167,7 +100177,7 @@
         "count": 2
       },
       {
-        "parameter": "Exhaled breath temperature",
+        "parameter": "Biomarkers: Cortisol",
         "count": 2
       },
       {
@@ -100175,11 +100185,11 @@
         "count": 2
       },
       {
-        "parameter": "Biomarkers: Heat shock protein (HSP)",
+        "parameter": "Exhaled breath temperature",
         "count": 2
       },
       {
-        "parameter": "Biomarkers: Cortisol",
+        "parameter": "Glucose",
         "count": 2
       },
       {
@@ -100191,11 +100201,7 @@
         "count": 1
       },
       {
-        "parameter": "Biomarkers: Free triiodothyronine (FT3)",
-        "count": 1
-      },
-      {
-        "parameter": "Biomarkers: Testosterone",
+        "parameter": "Biomarkers: Estradiol",
         "count": 1
       },
       {
@@ -100203,7 +100209,11 @@
         "count": 1
       },
       {
-        "parameter": "Biomarkers: Estradiol",
+        "parameter": "Biomarkers: Testosterone",
+        "count": 1
+      },
+      {
+        "parameter": "Biomarkers: Free triiodothyronine (FT3)",
         "count": 1
       },
       {
@@ -100215,19 +100225,19 @@
         "count": 1
       },
       {
-        "parameter": "Biomarkers: COX1",
-        "count": 1
-      },
-      {
         "parameter": "Pupillometry",
         "count": 1
       },
       {
-        "parameter": "Biomarkers: PGE2",
+        "parameter": "Biomarkers: COX1",
         "count": 1
       },
       {
         "parameter": "Biomarkers: COX2",
+        "count": 1
+      },
+      {
+        "parameter": "Biomarkers: PGE2",
         "count": 1
       },
       {
@@ -100270,7 +100280,7 @@
         34,
         15,
         34,
-        25,
+        26,
         18,
         19,
         14,
@@ -100283,7 +100293,7 @@
         42,
         19,
         24,
-        31,
+        32,
         23,
         15,
         10,
@@ -100296,7 +100306,7 @@
         15,
         4,
         16,
-        10,
+        11,
         1,
         11,
         2,
@@ -100342,13 +100352,13 @@
         1
       ],
       [
-        25,
-        31,
-        10,
+        26,
+        32,
+        11,
         15,
         5,
         6,
-        32,
+        33,
         3,
         4,
         0,
@@ -124670,7 +124680,7 @@
       {
         "period": "2023–24",
         "physio-mst-calculated": "N",
-        "count": 24
+        "count": 23
       },
       {
         "period": "2023–24",
@@ -124685,7 +124695,7 @@
       {
         "period": "2023–24",
         "physio-mst-calculated": "Y",
-        "count": 39
+        "count": 40
       }
     ],
     "points_totals": [
@@ -124731,7 +124741,7 @@
       },
       {
         "pt_label": "8",
-        "count": 25
+        "count": 26
       },
       {
         "pt_label": "9",
@@ -124781,6 +124791,10 @@
       },
       {
         "formula": "Kurazumi et al. (1994)",
+        "count": 1
+      },
+      {
+        "formula": "Li et al. (2018)",
         "count": 1
       },
       {
@@ -125015,7 +125029,7 @@
       {
         "period": "2023–24",
         "formula_grp": "Other/Multiple",
-        "count": 3
+        "count": 4
       },
       {
         "period": "2023–24",
@@ -125228,6 +125242,11 @@
         "pt_label": "8",
         "formula": "ISO 9886:2004",
         "count": 14
+      },
+      {
+        "pt_label": "8",
+        "formula": "Li et al. (2018)",
+        "count": 1
       },
       {
         "pt_label": "8",
@@ -125479,7 +125498,7 @@
       {
         "period": "2023–24",
         "pt_label": "8",
-        "count": 8
+        "count": 9
       },
       {
         "period": "2023–24",
@@ -125493,7 +125512,7 @@
       "2017–18": 22,
       "2019–20": 25,
       "2021–22": 38,
-      "2023–24": 39
+      "2023–24": 40
     },
     "periods": [
       "2013–14",
@@ -125503,17 +125522,17 @@
       "2021–22",
       "2023–24"
     ],
-    "n_mst_studies": 144
+    "n_mst_studies": 145
   },
   "open_data": {
     "data_avail_distribution": [
       {
         "status": "NR",
-        "count": 190
+        "count": 184
       },
       {
         "status": "Upon request",
-        "count": 62
+        "count": 68
       },
       {
         "status": "Not available for sharing",
@@ -127028,7 +127047,7 @@
       {
         "signal": "Oxygen saturation",
         "physio-sensing-method": "NR",
-        "count": 2
+        "count": 3
       },
       {
         "signal": "Oxygen saturation",
@@ -128047,6 +128066,12 @@
       },
       {
         "signal": "Oxygen saturation",
+        "physio-sensing-method": "NR",
+        "period": "2021–22",
+        "count": 1
+      },
+      {
+        "signal": "Oxygen saturation",
         "physio-sensing-method": "OHR/PPG",
         "period": "2023–24",
         "count": 1
@@ -128737,7 +128762,7 @@
       },
       {
         "signal": "Oxygen saturation",
-        "count": 32
+        "count": 33
       },
       {
         "signal": "Perfusion index",
@@ -128903,7 +128928,7 @@
       },
       {
         "signal": "Oxygen saturation",
-        "count": 32
+        "count": 33
       },
       {
         "signal": "Perfusion index",
@@ -129890,6 +129915,12 @@
         "physio-sensing-method": "NR",
         "brand": "CompuMedics Ltd.",
         "count": 2
+      },
+      {
+        "signal": "Oxygen saturation",
+        "physio-sensing-method": "NR",
+        "brand": "NR",
+        "count": 1
       },
       {
         "signal": "Oxygen saturation",
@@ -131551,6 +131582,11 @@
       },
       {
         "period": "2019–20",
+        "type": "Post hoc",
+        "count": 1
+      },
+      {
+        "period": "2019–20",
         "type": "Precedence",
         "count": 3
       },
@@ -131609,7 +131645,7 @@
       },
       {
         "type": "Post hoc",
-        "count": 2
+        "count": 3
       }
     ],
     "payment_distribution": [
@@ -134367,15 +134403,15 @@
         "count": 14
       },
       {
+        "brand": "BIOPAC",
+        "count": 12
+      },
+      {
         "brand": "Suunto",
         "count": 12
       },
       {
         "brand": "Heal Force",
-        "count": 12
-      },
-      {
-        "brand": "BIOPAC",
         "count": 12
       },
       {
@@ -134395,7 +134431,7 @@
         "count": 6
       },
       {
-        "brand": "Braun",
+        "brand": "ADInstruments",
         "count": 6
       },
       {
@@ -134403,12 +134439,16 @@
         "count": 6
       },
       {
-        "brand": "ADInstruments",
+        "brand": "Braun",
         "count": 6
       },
       {
         "brand": "Omega",
         "count": 6
+      },
+      {
+        "brand": "KERN",
+        "count": 5
       },
       {
         "brand": "Testo",
@@ -134419,19 +134459,19 @@
         "count": 5
       },
       {
-        "brand": "KERN",
-        "count": 5
-      },
-      {
-        "brand": "Mind Media",
-        "count": 4
-      },
-      {
         "brand": "Hidalgo",
         "count": 4
       },
       {
         "brand": "Vernier",
+        "count": 4
+      },
+      {
+        "brand": "Fitbit",
+        "count": 4
+      },
+      {
+        "brand": "Mind Media",
         "count": 4
       },
       {
@@ -134443,19 +134483,7 @@
         "count": 4
       },
       {
-        "brand": "Fitbit",
-        "count": 4
-      },
-      {
         "brand": "S&ME Company",
-        "count": 3
-      },
-      {
-        "brand": "Nanjing Ronghua",
-        "count": 3
-      },
-      {
-        "brand": "Advanced Brain Monitoring",
         "count": 3
       },
       {
@@ -134463,11 +134491,7 @@
         "count": 3
       },
       {
-        "brand": "NIPPON",
-        "count": 3
-      },
-      {
-        "brand": "Shimmer Sensing",
+        "brand": "Vyaire Medical",
         "count": 3
       },
       {
@@ -134475,11 +134499,15 @@
         "count": 3
       },
       {
+        "brand": "Nanjing Ronghua",
+        "count": 3
+      },
+      {
         "brand": "Libelium Co.",
         "count": 3
       },
       {
-        "brand": "Vyaire Medical",
+        "brand": "Advanced Brain Monitoring",
         "count": 3
       },
       {
@@ -134487,19 +134515,15 @@
         "count": 3
       },
       {
-        "brand": "Nikkiso-Therm",
-        "count": 2
+        "brand": "Shimmer Sensing",
+        "count": 3
       },
       {
-        "brand": "NeuroSky",
-        "count": 2
+        "brand": "NIPPON",
+        "count": 3
       },
       {
-        "brand": "Zephyr",
-        "count": 2
-      },
-      {
-        "brand": "Maastricht Instruments",
+        "brand": "Honeywell",
         "count": 2
       },
       {
@@ -134507,11 +134531,59 @@
         "count": 2
       },
       {
-        "brand": "Honeywell",
+        "brand": "CompuMedics Ltd.",
         "count": 2
       },
       {
-        "brand": "BodyCap",
+        "brand": "Beurer",
+        "count": 2
+      },
+      {
+        "brand": "LifeSense",
+        "count": 2
+      },
+      {
+        "brand": "FluxTeq",
+        "count": 2
+      },
+      {
+        "brand": "Nikkiso-Therm",
+        "count": 2
+      },
+      {
+        "brand": "Zephyr",
+        "count": 2
+      },
+      {
+        "brand": "Bitalino",
+        "count": 2
+      },
+      {
+        "brand": "DMS",
+        "count": 2
+      },
+      {
+        "brand": "Nonin Medical",
+        "count": 2
+      },
+      {
+        "brand": "CGX",
+        "count": 2
+      },
+      {
+        "brand": "Samsung",
+        "count": 2
+      },
+      {
+        "brand": "Philips",
+        "count": 2
+      },
+      {
+        "brand": "Maastricht Instruments",
+        "count": 2
+      },
+      {
+        "brand": "Mettler Toledo",
         "count": 2
       },
       {
@@ -134523,51 +134595,11 @@
         "count": 2
       },
       {
-        "brand": "FluxTeq",
+        "brand": "NeuroSky",
         "count": 2
       },
       {
-        "brand": "LifeSense",
-        "count": 2
-      },
-      {
-        "brand": "CompuMedics Ltd.",
-        "count": 2
-      },
-      {
-        "brand": "Samsung",
-        "count": 2
-      },
-      {
-        "brand": "Mettler Toledo",
-        "count": 2
-      },
-      {
-        "brand": "CGX",
-        "count": 2
-      },
-      {
-        "brand": "Nonin Medical",
-        "count": 2
-      },
-      {
-        "brand": "DMS",
-        "count": 2
-      },
-      {
-        "brand": "Philips",
-        "count": 2
-      },
-      {
-        "brand": "Beurer",
-        "count": 2
-      },
-      {
-        "brand": "PLUX",
-        "count": 2
-      },
-      {
-        "brand": "Bitalino",
+        "brand": "BodyCap",
         "count": 2
       },
       {
@@ -134575,19 +134607,11 @@
         "count": 2
       },
       {
+        "brand": "PLUX",
+        "count": 2
+      },
+      {
         "brand": "BEC-Ca",
-        "count": 1
-      },
-      {
-        "brand": "Roche Diagnostica",
-        "count": 1
-      },
-      {
-        "brand": "Recipe",
-        "count": 1
-      },
-      {
-        "brand": "PerkinElmer",
         "count": 1
       },
       {
@@ -134595,27 +134619,15 @@
         "count": 1
       },
       {
-        "brand": "TECNIMED SRL",
+        "brand": "PerkinElmer",
         "count": 1
       },
       {
-        "brand": "Yukai",
+        "brand": "Recipe",
         "count": 1
       },
       {
-        "brand": "Innpitron",
-        "count": 1
-      },
-      {
-        "brand": "Teclock",
-        "count": 1
-      },
-      {
-        "brand": "Lattron",
-        "count": 1
-      },
-      {
-        "brand": "Advance",
+        "brand": "Roche Diagnostica",
         "count": 1
       },
       {
@@ -134623,15 +134635,11 @@
         "count": 1
       },
       {
-        "brand": "Moor",
+        "brand": "Advance",
         "count": 1
       },
       {
-        "brand": "Gigarise",
-        "count": 1
-      },
-      {
-        "brand": "O&R Medical",
+        "brand": "Lattron",
         "count": 1
       },
       {
@@ -134643,67 +134651,27 @@
         "count": 1
       },
       {
-        "brand": "Ambient labs",
+        "brand": "Gigarise",
         "count": 1
       },
       {
-        "brand": "O2HEALTH",
+        "brand": "Yukai",
         "count": 1
       },
       {
-        "brand": "Hesvit",
+        "brand": "Moor",
         "count": 1
       },
       {
-        "brand": "CMM",
+        "brand": "Innpitron",
         "count": 1
       },
       {
-        "brand": "Movisens",
+        "brand": "Teclock",
         "count": 1
       },
       {
-        "brand": "National",
-        "count": 1
-      },
-      {
-        "brand": "POSH Mobile Ltd.",
-        "count": 1
-      },
-      {
-        "brand": "Microsoft",
-        "count": 1
-      },
-      {
-        "brand": "MedAir AB",
-        "count": 1
-      },
-      {
-        "brand": "Pocket-Pal",
-        "count": 1
-      },
-      {
-        "brand": "G.tech",
-        "count": 1
-      },
-      {
-        "brand": "NeuLog",
-        "count": 1
-      },
-      {
-        "brand": "GRAM Co.",
-        "count": 1
-      },
-      {
-        "brand": "Logitech",
-        "count": 1
-      },
-      {
-        "brand": "MR&D Pulse",
-        "count": 1
-      },
-      {
-        "brand": "Tyco Healthcare Group LP",
+        "brand": "TECNIMED SRL",
         "count": 1
       },
       {
@@ -134715,47 +134683,71 @@
         "count": 1
       },
       {
-        "brand": "Tobii",
+        "brand": "Pocket-Pal",
         "count": 1
       },
       {
-        "brand": "Kofoe",
+        "brand": "O&R Medical",
         "count": 1
       },
       {
-        "brand": "Xiaomi",
+        "brand": "G.tech",
         "count": 1
       },
       {
-        "brand": "EXTECH Instruments",
+        "brand": "NeuLog",
         "count": 1
       },
       {
-        "brand": "CorTemp",
+        "brand": "Logitech",
         "count": 1
       },
       {
-        "brand": "Promise Technology",
+        "brand": "GRAM Co.",
         "count": 1
       },
       {
-        "brand": "Spirit-Mind",
+        "brand": "Tyco Healthcare Group LP",
         "count": 1
       },
       {
-        "brand": "Tianjin Jingjin",
+        "brand": "MR&D Pulse",
         "count": 1
       },
       {
-        "brand": "PESA",
+        "brand": "POSH Mobile Ltd.",
         "count": 1
       },
       {
-        "brand": "Medtronic",
+        "brand": "National",
         "count": 1
       },
       {
-        "brand": "DFM20-10",
+        "brand": "MedAir AB",
+        "count": 1
+      },
+      {
+        "brand": "Microsoft",
+        "count": 1
+      },
+      {
+        "brand": "Movisens",
+        "count": 1
+      },
+      {
+        "brand": "CMM",
+        "count": 1
+      },
+      {
+        "brand": "Hesvit",
+        "count": 1
+      },
+      {
+        "brand": "O2HEALTH",
+        "count": 1
+      },
+      {
+        "brand": "Ambient labs",
         "count": 1
       },
       {
@@ -134763,19 +134755,63 @@
         "count": 1
       },
       {
-        "brand": "Kingst",
-        "count": 1
-      },
-      {
         "brand": "Intercross",
         "count": 1
       },
       {
-        "brand": "Dr. Diary Plus",
+        "brand": "Kingst",
         "count": 1
       },
       {
-        "brand": "Courage-Khazaka MPA-5",
+        "brand": "DFM20-10",
+        "count": 1
+      },
+      {
+        "brand": "CorTemp",
+        "count": 1
+      },
+      {
+        "brand": "EXTECH Instruments",
+        "count": 1
+      },
+      {
+        "brand": "Xiaomi",
+        "count": 1
+      },
+      {
+        "brand": "Medtronic",
+        "count": 1
+      },
+      {
+        "brand": "PESA",
+        "count": 1
+      },
+      {
+        "brand": "Kofoe",
+        "count": 1
+      },
+      {
+        "brand": "Tobii",
+        "count": 1
+      },
+      {
+        "brand": "Promise Technology",
+        "count": 1
+      },
+      {
+        "brand": "Tianjin Jingjin",
+        "count": 1
+      },
+      {
+        "brand": "Spirit-Mind",
+        "count": 1
+      },
+      {
+        "brand": "Ellab",
+        "count": 1
+      },
+      {
+        "brand": "Nikkiso-YSI",
         "count": 1
       },
       {
@@ -134787,11 +134823,15 @@
         "count": 1
       },
       {
-        "brand": "Nikkiso-YSI",
+        "brand": "Courage-Khazaka MPA-5",
         "count": 1
       },
       {
-        "brand": "Ellab",
+        "brand": "Dr. Diary Plus",
+        "count": 1
+      },
+      {
+        "brand": "Lepu Medical",
         "count": 1
       },
       {
@@ -134800,6 +134840,10 @@
       },
       {
         "brand": "DynaSense",
+        "count": 1
+      },
+      {
+        "brand": "Yumo",
         "count": 1
       },
       {
@@ -134827,11 +134871,7 @@
         "count": 1
       },
       {
-        "brand": "Yumo",
-        "count": 1
-      },
-      {
-        "brand": "Lepu Medical",
+        "brand": "Oxycon",
         "count": 1
       },
       {
@@ -134839,15 +134879,11 @@
         "count": 1
       },
       {
-        "brand": "Oxycon",
+        "brand": "Medisana",
         "count": 1
       },
       {
         "brand": "Abbott",
-        "count": 1
-      },
-      {
-        "brand": "Medisana",
         "count": 1
       },
       {
@@ -134902,6 +134938,41 @@
     "n_studies_with_brand": 263,
     "by_signal": [
       {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Blood pressure",
+        "count": 1
+      },
+      {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Heart/Pulse rate",
+        "count": 2
+      },
+      {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Metabolic rate/Gas exchange",
+        "count": 1
+      },
+      {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Oxygen saturation",
+        "count": 1
+      },
+      {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Skin conductance",
+        "count": 1
+      },
+      {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Skin temperature",
+        "count": 1
+      },
+      {
+        "physio-sensor-brand": "ADInstruments",
+        "physio-parameter": "Sweat indicators",
+        "count": 3
+      },
+      {
         "physio-sensor-brand": "BIOPAC",
         "physio-parameter": "EEG",
         "count": 3
@@ -134920,11 +134991,6 @@
         "physio-sensor-brand": "BIOPAC",
         "physio-parameter": "Skin temperature",
         "count": 9
-      },
-      {
-        "physio-sensor-brand": "Braun",
-        "physio-parameter": "Core/Body temperature",
-        "count": 6
       },
       {
         "physio-sensor-brand": "Emotiv",
@@ -139870,7 +139936,7 @@
       {
         "physio-sensing-method": "NR",
         "physio-sensor-brand": "NR",
-        "count": 26
+        "count": 27
       },
       {
         "physio-sensing-method": "NR",
@@ -142052,7 +142118,7 @@
       {
         "signal": "Oxygen saturation",
         "period": "2021–22",
-        "count": 15
+        "count": 16
       },
       {
         "signal": "Oxygen saturation",
@@ -149567,7 +149633,7 @@
       "pop-no-tot": "14",
       "pop-male-no": "7",
       "pop-fem-no": "7",
-      "signals_measured": "Biomarkers: Immunoglobulin E (IgE), Core/Body temperature, Heart/Pulse rate, Skin temperature"
+      "signals_measured": "Biomarkers: Immunoglobulin E (IgE), Core/Body temperature, Heart/Pulse rate, Oxygen saturation, Skin temperature"
     },
     {
       "id-pub-id": 1159,
@@ -150130,7 +150196,7 @@
       "exp-type": "Living Lab",
       "exp-spatial-typology": "Office/Workstations",
       "exp-domains": "Air temperature",
-      "data-avail": "NR",
+      "data-avail": "Upon request",
       "pop-no-tot": "12",
       "pop-male-no": "7",
       "pop-fem-no": "5",
@@ -150571,7 +150637,7 @@
       "exp-type": "Lab",
       "exp-spatial-typology": "Seating",
       "exp-domains": "Air temperature, Clothing",
-      "data-avail": "NR",
+      "data-avail": "Upon request",
       "pop-no-tot": "30",
       "pop-male-no": "17",
       "pop-fem-no": "13",
@@ -150613,7 +150679,7 @@
       "exp-type": "Lab",
       "exp-spatial-typology": "Seating",
       "exp-domains": "Air temperature, Relative humidity",
-      "data-avail": "NR",
+      "data-avail": "Upon request",
       "pop-no-tot": "8",
       "pop-male-no": "4",
       "pop-fem-no": "4",
@@ -150886,7 +150952,7 @@
       "exp-type": "Lab",
       "exp-spatial-typology": "Office/Workstations",
       "exp-domains": "Air temperature, Illumination, Sound level, CO2",
-      "data-avail": "NR",
+      "data-avail": "Upon request",
       "pop-no-tot": "12",
       "pop-male-no": "7",
       "pop-fem-no": "5",
@@ -151726,7 +151792,7 @@
       "exp-type": "Lab",
       "exp-spatial-typology": "Office/Workstations",
       "exp-domains": "Air temperature, Sound level",
-      "data-avail": "NR",
+      "data-avail": "Upon request",
       "pop-no-tot": "32",
       "pop-male-no": "16",
       "pop-fem-no": "16",
@@ -152104,7 +152170,7 @@
       "exp-type": "Lab",
       "exp-spatial-typology": "Office/Workstations",
       "exp-domains": "Air temperature",
-      "data-avail": "NR",
+      "data-avail": "Upon request",
       "pop-no-tot": "30",
       "pop-male-no": "14",
       "pop-fem-no": "16",
@@ -152156,11 +152222,11 @@
   "summary": {
     "n_publications": 273,
     "n_experiments": 295,
-    "n_rows": 2200,
+    "n_rows": 2201,
     "n_variables": 206,
     "year_min": 2013,
     "year_max": 2024,
-    "generated_at": "2026-11-21T11:40:40.537896"
+    "generated_at": "2026-12-03T19:22:38.069069"
   },
   "variable_dictionary": {
     "data": [

@@ -1329,6 +1329,7 @@
         "Biomarkers: Immunoglobulin E (IgE)",
         "Core/Body temperature",
         "Heart/Pulse rate",
+        "Oxygen saturation",
         "Skin temperature"
       ],
       "count": 1,
@@ -1864,11 +1865,11 @@
     },
     {
       "size": 4,
-      "count": 37
+      "count": 36
     },
     {
       "size": 5,
-      "count": 15
+      "count": 16
     },
     {
       "size": 6,
@@ -14074,11 +14075,11 @@
       },
       {
         "label": "Oxygen saturation",
-        "count": 32,
+        "count": 33,
         "cells": [
           {
             "setting": "Lab",
-            "count": 23,
+            "count": 24,
             "ids": [
               "1014_1",
               "1022_1",
@@ -14092,6 +14093,7 @@
               "1141_1",
               "1145_1",
               "1148_1",
+              "1158_1",
               "1160_1",
               "1167_1",
               "1177_1",

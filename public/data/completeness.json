@@ -2,12 +2,12 @@
   "data": [
     {
       "category": "Population",
-      "pct_reported": 60.4,
+      "pct_reported": 60.5,
       "n_fields": 18
     },
     {
       "category": "Physiological",
-      "pct_reported": 64.9,
+      "pct_reported": 65.1,
       "n_fields": 12
     },
     {

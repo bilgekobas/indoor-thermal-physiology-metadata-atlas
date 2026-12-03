@@ -21229,6 +21229,7 @@
           "Biomarkers: Immunoglobulin E (IgE)",
           "Core/Body temperature",
           "Heart/Pulse rate",
+          "Oxygen saturation",
           "Skin temperature"
         ],
         "methods": [
@@ -21321,6 +21322,12 @@
         },
         {
           "signals": "Heart/Pulse rate",
+          "methods": "Not reported",
+          "sites": "Not reported",
+          "brands": "Not reported"
+        },
+        {
+          "signals": "Oxygen saturation",
           "methods": "Not reported",
           "sites": "Not reported",
           "brands": "Not reported"
@@ -33699,7 +33706,7 @@
           "Cwb, Cwa"
         ],
         "availability": [
-          "Not reported"
+          "Upon request"
         ],
         "protocol": [
           "Blinding",
@@ -34410,7 +34417,7 @@
           "Dwa"
         ],
         "availability": [
-          "Not reported"
+          "Upon request"
         ],
         "protocol": [
           "Circadian control",
@@ -34804,7 +34811,7 @@
           "Dfa/Dfb"
         ],
         "availability": [
-          "Not reported"
+          "Upon request"
         ],
         "protocol": [
           "Observed clothing",
@@ -35192,7 +35199,7 @@
           "Not reported"
         ],
         "availability": [
-          "Not reported"
+          "Upon request"
         ],
         "protocol": [
           "Avoid physical activity",
@@ -35646,7 +35653,7 @@
           "BSk"
         ],
         "availability": [
-          "Not reported"
+          "Upon request"
         ],
         "protocol": [
           "Avoid stimulants",
@@ -36453,7 +36460,7 @@
           "Cwa"
         ],
         "availability": [
-          "Not reported"
+          "Upon request"
         ],
         "protocol": [
           "Avoid heavy meals",
